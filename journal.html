@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Quran Journal - Reflections</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🌿 My Reflections</h1>
+
+  <div class="reflection-container">
+  <div class="reflection-box">
+
+    <form id="noteForm" onsubmit="saveNote(event)">
+      <input type="text" id="surahName" placeholder="Surah Name">
+      <textarea id="noteText" placeholder="Write your reflection..."></textarea>
+      <button type="button" onclick="saveNote()">Save Note</button>
+    </form>
+  </div>
+
+  <div class="notes-box">
+    <h2>Saved Notes</h2>
+    <div id="notesList"></div>
+    <div id="alertBox" class="alert"></div>
+  </div>
+</div>
+
+    <button class="back-btn" onclick="window.location.href='index.html'">⬅ Back to Search</button>
+    <script src="fetch.js"></script>
+</body>
+</html>

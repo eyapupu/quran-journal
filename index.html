@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Quran Journal - Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>📖 Quran Surah Information</h1>
+
+    <div>
+        <select id="searchInput">
+            <option value="">Select a Surah</option>
+        </select>
+        <button onclick="searchSurah()">Search</button>
+        <button onclick="viewAllSurahs()">View All Surahs</button>
+    </div>
+
+    <div id="result"></div>
+
+    <script src="fetch.js"></script>
+</body>
+</html>
